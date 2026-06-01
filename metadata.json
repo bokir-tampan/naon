@@ -1,0 +1,6 @@
+{
+  "name": "Zxpedia",
+  "description": "Zxpedia Mobile App for PPOB, VPN, and Digital Services",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

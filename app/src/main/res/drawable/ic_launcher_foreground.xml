@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centering a 48x48 icon on a 108x108 canvas -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M81,72v3c0,3.3 -2.7,6 -6,6H33c-3.3,0 -6,-2.7 -6,-6V33c0,-3.3 2.7,-6 6,-6h42c3.3,0 6,2.7 6,6v3H54c-3.3,0 -6,2.7 -6,6v24c0,3.3 2.7,6 6,6h27zM54,66h30V42H54v24zM66,58.5c-2.49,0 -4.5,-2.01 -4.5,-4.5s2.01,-4.5 4.5,-4.5s4.5,2.01 4.5,4.5s-2.01,4.5 -4.5,4.5z" />
+</vector>
